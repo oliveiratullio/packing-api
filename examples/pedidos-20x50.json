@@ -1,0 +1,8104 @@
+{
+  "pedidos": [
+    {
+      "pedido_id": 1,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_1_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_1_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_1_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_1_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_1_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_1_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_1_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_1_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_1_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_1_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_1_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_1_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_1_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_1_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_1_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_1_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_1_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_1_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_1_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_1_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_1_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_1_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_1_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_1_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_1_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_1_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_1_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_1_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_1_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_1_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_1_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_1_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_1_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_1_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_1_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_1_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_1_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_1_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_1_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_1_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_1_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_1_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_1_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_1_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_1_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_1_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_1_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_1_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_1_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_1_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 2,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_2_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_2_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_2_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_2_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_2_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_2_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_2_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_2_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_2_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_2_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_2_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_2_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_2_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_2_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_2_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_2_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_2_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_2_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_2_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_2_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_2_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_2_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_2_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_2_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_2_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_2_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_2_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_2_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_2_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_2_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_2_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_2_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_2_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_2_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_2_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_2_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_2_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_2_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_2_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_2_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_2_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_2_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_2_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_2_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_2_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_2_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_2_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_2_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_2_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_2_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 3,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_3_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_3_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_3_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_3_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_3_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_3_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_3_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_3_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_3_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_3_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_3_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_3_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_3_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_3_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_3_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_3_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_3_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_3_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_3_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_3_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_3_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_3_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_3_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_3_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_3_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_3_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_3_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_3_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_3_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_3_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_3_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_3_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_3_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_3_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_3_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_3_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_3_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_3_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_3_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_3_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_3_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_3_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_3_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_3_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_3_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_3_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_3_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_3_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_3_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_3_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 4,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_4_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_4_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_4_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_4_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_4_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_4_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_4_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_4_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_4_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_4_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_4_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_4_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_4_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_4_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_4_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_4_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_4_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_4_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_4_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_4_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_4_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_4_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_4_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_4_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_4_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_4_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_4_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_4_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_4_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_4_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_4_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_4_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_4_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_4_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_4_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_4_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_4_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_4_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_4_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_4_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_4_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_4_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_4_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_4_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_4_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_4_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_4_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_4_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_4_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_4_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 5,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_5_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_5_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_5_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_5_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_5_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_5_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_5_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_5_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_5_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_5_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_5_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_5_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_5_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_5_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_5_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_5_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_5_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_5_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_5_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_5_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_5_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_5_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_5_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_5_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_5_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_5_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_5_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_5_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_5_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_5_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_5_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_5_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_5_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_5_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_5_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_5_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_5_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_5_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_5_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_5_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_5_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_5_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_5_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_5_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_5_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_5_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_5_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_5_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_5_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_5_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 6,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_6_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_6_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_6_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_6_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_6_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_6_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_6_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_6_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_6_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_6_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_6_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_6_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_6_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_6_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_6_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_6_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_6_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_6_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_6_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_6_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_6_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_6_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_6_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_6_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_6_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_6_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_6_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_6_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_6_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_6_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_6_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_6_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_6_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_6_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_6_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_6_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_6_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_6_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_6_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_6_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_6_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_6_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_6_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_6_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_6_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_6_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_6_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_6_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_6_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_6_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 7,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_7_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_7_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_7_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_7_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_7_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_7_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_7_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_7_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_7_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_7_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_7_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_7_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_7_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_7_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_7_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_7_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_7_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_7_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_7_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_7_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_7_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_7_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_7_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_7_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_7_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_7_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_7_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_7_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_7_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_7_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_7_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_7_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_7_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_7_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_7_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_7_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_7_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_7_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_7_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_7_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_7_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_7_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_7_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_7_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_7_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_7_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_7_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_7_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_7_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_7_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 8,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_8_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_8_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_8_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_8_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_8_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_8_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_8_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_8_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_8_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_8_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_8_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_8_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_8_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_8_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_8_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_8_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_8_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_8_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_8_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_8_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_8_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_8_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_8_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_8_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_8_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_8_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_8_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_8_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_8_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_8_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_8_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_8_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_8_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_8_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_8_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_8_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_8_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_8_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_8_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_8_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_8_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_8_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_8_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_8_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_8_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_8_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_8_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_8_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_8_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_8_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 9,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_9_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_9_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_9_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_9_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_9_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_9_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_9_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_9_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_9_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_9_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_9_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_9_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_9_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_9_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_9_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_9_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_9_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_9_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_9_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_9_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_9_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_9_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_9_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_9_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_9_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_9_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_9_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_9_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_9_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_9_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_9_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_9_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_9_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_9_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_9_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_9_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_9_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_9_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_9_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_9_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_9_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_9_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_9_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_9_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_9_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_9_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_9_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_9_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_9_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_9_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 10,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_10_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_10_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_10_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_10_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_10_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_10_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_10_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_10_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_10_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_10_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_10_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_10_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_10_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_10_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_10_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_10_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_10_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_10_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_10_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_10_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_10_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_10_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_10_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_10_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_10_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_10_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_10_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_10_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_10_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_10_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_10_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_10_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_10_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_10_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_10_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_10_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_10_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_10_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_10_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_10_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_10_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_10_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_10_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_10_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_10_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_10_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_10_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_10_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_10_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_10_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 11,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_11_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_11_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_11_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_11_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_11_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_11_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_11_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_11_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_11_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_11_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_11_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_11_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_11_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_11_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_11_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_11_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_11_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_11_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_11_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_11_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_11_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_11_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_11_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_11_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_11_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_11_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_11_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_11_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_11_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_11_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_11_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_11_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_11_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_11_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_11_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_11_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_11_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_11_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_11_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_11_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_11_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_11_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_11_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_11_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_11_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_11_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_11_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_11_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_11_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_11_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 12,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_12_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_12_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_12_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_12_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_12_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_12_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_12_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_12_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_12_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_12_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_12_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_12_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_12_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_12_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_12_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_12_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_12_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_12_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_12_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_12_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_12_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_12_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_12_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_12_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_12_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_12_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_12_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_12_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_12_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_12_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_12_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_12_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_12_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_12_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_12_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_12_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_12_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_12_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_12_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_12_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_12_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_12_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_12_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_12_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_12_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_12_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_12_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_12_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_12_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_12_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 13,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_13_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_13_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_13_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_13_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_13_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_13_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_13_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_13_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_13_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_13_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_13_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_13_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_13_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_13_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_13_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_13_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_13_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_13_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_13_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_13_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_13_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_13_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_13_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_13_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_13_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_13_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_13_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_13_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_13_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_13_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_13_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_13_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_13_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_13_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_13_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_13_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_13_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_13_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_13_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_13_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_13_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_13_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_13_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_13_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_13_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_13_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_13_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_13_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_13_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_13_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 14,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_14_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_14_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_14_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_14_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_14_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_14_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_14_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_14_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_14_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_14_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_14_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_14_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_14_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_14_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_14_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_14_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_14_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_14_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_14_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_14_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_14_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_14_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_14_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_14_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_14_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_14_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_14_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_14_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_14_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_14_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_14_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_14_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_14_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_14_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_14_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_14_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_14_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_14_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_14_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_14_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_14_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_14_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_14_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_14_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_14_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_14_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_14_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_14_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_14_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_14_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 15,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_15_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_15_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_15_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_15_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_15_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_15_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_15_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_15_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_15_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_15_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_15_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_15_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_15_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_15_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_15_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_15_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_15_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_15_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_15_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_15_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_15_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_15_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_15_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_15_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_15_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_15_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_15_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_15_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_15_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_15_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_15_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_15_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_15_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_15_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_15_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_15_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_15_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_15_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_15_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_15_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_15_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_15_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_15_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_15_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_15_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_15_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_15_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_15_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_15_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_15_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 16,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_16_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_16_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_16_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_16_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_16_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_16_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_16_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_16_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_16_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_16_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_16_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_16_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_16_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_16_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_16_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_16_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_16_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_16_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_16_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_16_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_16_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_16_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_16_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_16_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_16_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_16_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_16_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_16_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_16_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_16_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_16_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_16_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_16_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_16_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_16_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_16_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_16_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_16_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_16_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_16_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_16_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_16_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_16_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_16_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_16_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_16_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_16_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_16_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_16_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_16_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 17,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_17_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_17_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_17_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_17_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_17_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_17_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_17_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_17_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_17_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_17_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_17_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_17_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_17_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_17_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_17_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_17_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_17_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_17_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_17_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_17_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_17_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_17_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_17_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_17_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_17_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_17_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_17_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_17_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_17_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_17_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_17_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_17_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_17_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_17_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_17_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_17_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_17_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_17_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_17_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_17_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_17_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_17_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_17_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_17_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_17_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_17_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_17_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_17_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_17_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_17_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 18,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_18_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_18_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_18_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_18_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_18_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_18_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_18_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_18_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_18_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_18_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_18_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_18_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_18_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_18_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_18_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_18_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_18_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_18_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_18_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_18_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_18_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_18_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_18_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_18_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_18_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_18_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_18_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_18_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_18_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_18_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_18_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_18_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_18_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_18_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_18_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_18_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_18_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_18_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_18_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_18_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_18_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_18_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_18_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_18_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_18_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_18_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_18_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_18_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_18_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_18_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 19,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_19_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_19_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_19_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_19_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_19_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_19_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_19_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_19_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_19_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_19_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_19_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_19_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_19_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_19_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_19_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_19_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_19_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_19_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_19_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_19_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_19_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_19_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_19_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_19_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_19_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_19_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_19_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_19_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_19_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_19_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_19_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_19_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_19_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_19_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_19_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_19_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_19_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_19_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_19_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_19_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_19_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_19_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_19_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_19_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_19_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_19_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_19_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_19_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_19_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_19_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    },
+    {
+      "pedido_id": 20,
+      "produtos": [
+        {
+          "produto_id": "Monitor 24\"_20_1",
+          "dimensoes": {
+            "altura": 35,
+            "largura": 55,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Monitor 27\"_20_2",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 60,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Monitor 32\"_20_3",
+          "dimensoes": {
+            "altura": 45,
+            "largura": 70,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "TV 43\"_20_4",
+          "dimensoes": {
+            "altura": 60,
+            "largura": 100,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "TV 55\"_20_5",
+          "dimensoes": {
+            "altura": 75,
+            "largura": 125,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Notebook 15\"_20_6",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 35,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Notebook 17\"_20_7",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Tablet 10\"_20_8",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 25,
+            "comprimento": 17
+          }
+        },
+        {
+          "produto_id": "Tablet 12\"_20_9",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 30,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "PS5_20_10",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 10,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Xbox Series X_20_11",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 15,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Nintendo Switch_20_12",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Volante Gamer_20_13",
+          "dimensoes": {
+            "altura": 40,
+            "largura": 30,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Joystick Arcade_20_14",
+          "dimensoes": {
+            "altura": 15,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle PS5_20_15",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Controle Xbox_20_16",
+          "dimensoes": {
+            "altura": 6,
+            "largura": 15,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Teclado Mecânico_20_17",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 45,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Teclado Compacto_20_18",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 35,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Gamer_20_19",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Mouse Óptico_20_20",
+          "dimensoes": {
+            "altura": 4,
+            "largura": 6,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Grande_20_21",
+          "dimensoes": {
+            "altura": 0.5,
+            "largura": 40,
+            "comprimento": 30
+          }
+        },
+        {
+          "produto_id": "Mouse Pad Pequeno_20_22",
+          "dimensoes": {
+            "altura": 0.3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Webcam HD_20_23",
+          "dimensoes": {
+            "altura": 7,
+            "largura": 10,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Webcam 4K_20_24",
+          "dimensoes": {
+            "altura": 8,
+            "largura": 12,
+            "comprimento": 6
+          }
+        },
+        {
+          "produto_id": "Microfone USB_20_25",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 10,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Microfone Condensador_20_26",
+          "dimensoes": {
+            "altura": 30,
+            "largura": 12,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Headset Gamer_20_27",
+          "dimensoes": {
+            "altura": 25,
+            "largura": 15,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Headset Bluetooth_20_28",
+          "dimensoes": {
+            "altura": 20,
+            "largura": 18,
+            "comprimento": 22
+          }
+        },
+        {
+          "produto_id": "Fone Intra-auricular_20_29",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 3,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 2m_20_30",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo HDMI 5m_20_31",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 500
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 1m_20_32",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 100
+          }
+        },
+        {
+          "produto_id": "Cabo USB-C 2m_20_33",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 200
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 3m_20_34",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Cabo Ethernet 10m_20_35",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 1000
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 1.5m_20_36",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 150
+          }
+        },
+        {
+          "produto_id": "Cabo de Força 3m_20_37",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 1,
+            "comprimento": 300
+          }
+        },
+        {
+          "produto_id": "Carregador USB_20_38",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Carregador Portátil_20_39",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 8,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Hub USB 4 portas_20_40",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 8,
+            "comprimento": 12
+          }
+        },
+        {
+          "produto_id": "Hub USB 7 portas_20_41",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 12,
+            "comprimento": 15
+          }
+        },
+        {
+          "produto_id": "Adaptador HDMI-VGA_20_42",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 5,
+            "comprimento": 3
+          }
+        },
+        {
+          "produto_id": "Adaptador USB-C-HDMI_20_43",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 4,
+            "comprimento": 2
+          }
+        },
+        {
+          "produto_id": "Suporte Notebook_20_44",
+          "dimensoes": {
+            "altura": 5,
+            "largura": 30,
+            "comprimento": 25
+          }
+        },
+        {
+          "produto_id": "Suporte Monitor_20_45",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Cooler Notebook_20_46",
+          "dimensoes": {
+            "altura": 2,
+            "largura": 25,
+            "comprimento": 20
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 6 tomadas_20_47",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 15,
+            "comprimento": 8
+          }
+        },
+        {
+          "produto_id": "Filtro de Linha 8 tomadas_20_48",
+          "dimensoes": {
+            "altura": 3,
+            "largura": 20,
+            "comprimento": 10
+          }
+        },
+        {
+          "produto_id": "Pendrive 32GB_20_49",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        },
+        {
+          "produto_id": "Pendrive 64GB_20_50",
+          "dimensoes": {
+            "altura": 1,
+            "largura": 2,
+            "comprimento": 5
+          }
+        }
+      ]
+    }
+  ]
+}
